@@ -1,0 +1,1821 @@
+{
+  "CRMOP": {
+    "type": "CRMOP",
+    "paths": [
+      "executed"
+    ],
+    "description": "Criar oportunidade no CRM",
+    "description_values_empty": "Criar oportunidade no CRM <br><span class=\"empty-values-description\">Selecione os critérios</span>",
+    "description_values_format": "Criar oportunidade no CRM <br>funil <b>{{funnel}}</b>, etapa <b>{{step}}</b> para <b>{{owner}}</b>",
+    "advanced": false,
+    "labels": {
+      "preview": false,
+      "new": true
+    },
+    "form": {
+      "title": "Criar oportunidade no CRM",
+      "fields": [
+        {
+          "id": "funnel",
+          "description": "Criar a oportunidade no funil",
+          "type": "autocomplete",
+          "default": "",
+          "validation": "^.{1,255}$",
+          "validation_message": "Selecione um funil para continuar.",
+          "options": []
+        },
+        {
+          "id": "step",
+          "description": "E na etapa",
+          "type": "autocomplete",
+          "default": "",
+          "validation": "^.{1,255}$",
+          "validation_message": "Selecione uma etapa para continuar.",
+          "options": []
+        },
+        {
+          "id": "owner",
+          "description": "Para o responsável",
+          "type": "autocomplete",
+          "default": "",
+          "validation": "^.{1,255}$",
+          "validation_message": "Selecione um responsável para continuar.",
+          "options": []
+        }
+      ]
+    },
+    "unreleased": false
+  },
+  "WTDEL": {
+    "type": "WTDEL",
+    "paths": [
+      "executed"
+    ],
+    "description": "Esperar",
+    "description_values_empty": "Esperar <span class=\"empty-values-description\">Selecione um tempo de espera</span>",
+    "description_values_format": "Esperar<br><b>{{days}} dia(s), {{hours}} horas e {{minutes}} minutos</b>",
+    "advanced": false,
+    "labels": {
+      "preview": false,
+      "new": false
+    },
+    "form": {
+      "title": "Esperar por...",
+      "fields": [
+        {
+          "id": "days",
+          "description": "Dias",
+          "type": "number",
+          "default": "1",
+          "validation": "^[0-9]{1,3}$",
+          "validation_message": "O valor deve ser um número válido e no máximo 3 caracteres",
+          "options": []
+        },
+        {
+          "id": "hours",
+          "description": "Horas",
+          "type": "number",
+          "default": "0",
+          "validation": "^([0-9]|0[0-9]|1[0-9]|2[0-3])$",
+          "validation_message": "O valor deve ser um número válido menor que 24",
+          "options": []
+        },
+        {
+          "id": "minutes",
+          "description": "Minutos",
+          "type": "number",
+          "default": "0",
+          "validation": "^[0-5]?[0-9]$",
+          "validation_message": "O valor deve ser um número válido menor que 60",
+          "options": []
+        }
+      ]
+    },
+    "unreleased": false
+  },
+  "WTFIX": {
+    "type": "WTFIX",
+    "paths": [
+      "executed"
+    ],
+    "description": "Esperar e Agendar Horário",
+    "description_values_empty": "Esperar e Agendar Horário <span class=\"empty-values-description\">Configure um intervalo</span>",
+    "description_values_format": "Esperar e Agendar Horário<br><b>após {{days}} dia(s) entre as {{utc_time_range}}<b>",
+    "advanced": true,
+    "labels": {
+      "preview": false,
+      "new": false
+    },
+    "form": {
+      "title": "Esperar e Agendar Horário",
+      "fields": [
+        {
+          "id": "days",
+          "description": "Dias",
+          "type": "number",
+          "default": "0",
+          "validation": "^[0-9]{1,3}$",
+          "validation_message": "O valor deve ser um número válido e no máximo 3 caracteres",
+          "options": []
+        },
+        {
+          "id": "utc_time_range",
+          "description": "Intervalo de hora",
+          "type": "select",
+          "default": "",
+          "validation": "[0-9;]+$",
+          "validation_message": "Selecione um intervalo",
+          "options": [
+            {
+              "": "Selecione..."
+            },
+            {
+              "3;5": "00:00 ~ 02:00"
+            },
+            {
+              "5;7": "02:00 ~ 04:00"
+            },
+            {
+              "7;9": "04:00 ~ 06:00"
+            },
+            {
+              "9;11": "06:00 ~ 08:00"
+            },
+            {
+              "11;13": "08:00 ~ 10:00"
+            },
+            {
+              "13;15": "10:00 ~ 12:00"
+            },
+            {
+              "15;17": "12:00 ~ 14:00"
+            },
+            {
+              "17;19": "14:00 ~ 16:00"
+            },
+            {
+              "19;21": "16:00 ~ 18:00"
+            },
+            {
+              "21;23": "18:00 ~ 20:00"
+            },
+            {
+              "23;1": "20:00 ~ 22:00"
+            },
+            {
+              "1;3": "22:00 ~ 23:59"
+            }
+          ]
+        }
+      ]
+    },
+    "unreleased": false
+  },
+  "CDWTD": {
+    "type": "CDWTD",
+    "paths": [
+      "true",
+      "false"
+    ],
+    "description": "Esperar e agendar data e hora",
+    "description_values_empty": "Esperar e agendar data e hora <span class=\"empty-values-description\">Selecione a data e a hora</span>",
+    "description_values_format": "Esperar e agendar data e hora <br><b>{{date}} às {{time}}</b>",
+    "advanced": true,
+    "labels": {
+      "preview": false,
+      "new": false
+    },
+    "form": {
+      "title": "Agendar data e hora",
+      "fields": [
+        {
+          "id": "utc_scheduled_datetime",
+          "description": "Data e hora",
+          "type": "text",
+          "default": "",
+          "validation": "^(\\d{4}([-])(0[1-9]|1[012])\\2(0[1-9]|[12][0-9]|3[01])T([0-1][0-9]|2[0-3]):([0-5][0-9]):([0-5][0-9])Z)$",
+          "validation_message": "A data deverá estar em um formato válido {{dateFormat}} e a hora deve estar entre 00:00 e 23:59.",
+          "options": []
+        }
+      ]
+    },
+    "unreleased": false
+  },
+  "CDEMA": {
+    "type": "CDEMA",
+    "paths": [
+      "true",
+      "false"
+    ],
+    "description": "Dividir caminho (por Email do Fluxo)",
+    "description_values_empty": "Dividir caminho <span class=\"empty-values-description\">Selecione um email do fluxo</span>",
+    "description_values_format": "{{event_type}} <br><b>{{workflow_action_id}}</b>",
+    "advanced": true,
+    "labels": {
+      "preview": false,
+      "new": false
+    },
+    "form": {
+      "title": "Dividir caminho (por Email do Fluxo)",
+      "fields": [
+        {
+          "id": "event_type",
+          "description": "Ação do lead",
+          "type": "select",
+          "default": "",
+          "validation": "^.{1,255}$",
+          "validation_message": "Selecione um ação",
+          "options": [
+            {
+              "": "Selecione..."
+            },
+            {
+              "open": "Abriu o email"
+            },
+            {
+              "click": "Clicou no email"
+            }
+          ]
+        },
+        {
+          "id": "workflow_action_id",
+          "description": "Email do fluxo",
+          "type": "select",
+          "default": "",
+          "validation": "^.{1,255}$",
+          "validation_message": "Selecione um email",
+          "options": [
+            {
+              "": "Selecione..."
+            }
+          ]
+        }
+      ]
+    },
+    "unreleased": false
+  },
+  "JNPTH": {
+    "type": "JNPTH",
+    "paths": [
+      "executed"
+    ],
+    "description": "Unir caminho",
+    "description_values_empty": "Unir caminho",
+    "description_values_format": "Unir caminho",
+    "advanced": true,
+    "labels": {
+      "preview": false,
+      "new": false
+    },
+    "form": {
+      "title": "Unir caminho",
+      "fields": [
+        {
+          "id": "workflow_action_id",
+          "description": "Unir caminho",
+          "type": "text",
+          "default": "",
+          "validation": "^.{1,255}$",
+          "validation_message": "Selecione uma ação de destino para unir o caminho ou exclua a ação para cancelar.",
+          "options": []
+        }
+      ]
+    },
+    "unreleased": false
+  },
+  "RMLFW": {
+    "type": "RMLFW",
+    "paths": [
+      "executed"
+    ],
+    "description": "Remover Lead de outro fluxo",
+    "description_values_empty": "Remover Lead de outro fluxo de automação<br><span class=\"empty-values-description\">Selecione um fluxo paralelo</span>",
+    "description_values_format": "Remover Lead de outro fluxo de automação<br> <b>{{workflow_ids}}</b>",
+    "advanced": true,
+    "labels": {
+      "preview": false,
+      "new": false
+    },
+    "form": {
+      "title": "Remover Lead de outro fluxo",
+      "fields": [
+        {
+          "id": "workflow_ids",
+          "description": "Remover Lead do fluxo de automação",
+          "type": "autocomplete",
+          "default": "",
+          "validation": "^[0-9a-fA-F]{8}\\-[0-9a-fA-F]{4}\\-[0-9a-fA-F]{4}\\-[0-9a-fA-F]{4}\\-[0-9a-fA-F]{12}$",
+          "validation_message": "Selecione ao menos um fluxo paralelo",
+          "options": [
+            {
+              "e83aff8f-4446-4afb-b10a-41138c1792f0": "agradecimento"
+            },
+            {
+              "081176e4-886d-4453-8cd1-d552166ae6b5": "Agradecimento"
+            },
+            {
+              "16248533-aed9-47cc-acdf-145395e64704": "Agradecimento sua inscrição!"
+            },
+            {
+              "d0bc43f0-db07-4723-a335-2c2ed61e278c": "Agradecimento sua inscrição! - CICLO DE ENCONTROS EMPRESARIAIS"
+            },
+            {
+              "57d4c6bf-4244-43e7-9ea1-6ff1ac534b66": "Como evitar processos judiciais na sua empresa 23/01 confirmação de presença"
+            },
+            {
+              "d1dcd1e8-86ed-4b18-bca7-79f196eb53e1": "confirmação"
+            },
+            {
+              "d952489f-ef83-4f75-b865-9c9a49e43a5c": "Curso NR-1"
+            },
+            {
+              "8b5f1ff8-79d4-4296-a838-f2937b184ca8": "Curso PLR"
+            },
+            {
+              "5f497dc7-9839-4125-81d3-1aeb1b6bf911": "Escola de negócios"
+            },
+            {
+              "2519617b-5e5d-48dd-a58d-318be8616b64": "Fluxo Assembleia"
+            },
+            {
+              "a300dcc2-0334-4924-9640-492a5b19711b": "Fluxo Café da Manhã Contabilidades"
+            },
+            {
+              "6db02ba8-1fa4-42e3-bc64-226ea68fe53d": "Fluxo CCT - Curso PLR"
+            },
+            {
+              "46af0f11-cb37-4c55-bbd2-7cf1f8a2c326": "Fluxo Curso PLR"
+            },
+            {
+              "178054e8-b9f4-4156-b9ea-29f7c059e24a": "Fluxo Palestra"
+            },
+            {
+              "5aa47010-0581-4fbf-b073-dac0ce7fc11f": "Fluxo Palestra - duplicado"
+            },
+            {
+              "daac37b1-9e41-4bdf-9e97-ac606c5a6c5d": "Lembrete Assembleia"
+            },
+            {
+              "50fefc9f-c83d-4ae1-9486-e14d57858d02": "Obrigado por se inscrever na assembleia!"
+            },
+            {
+              "71f84a20-0766-4293-a448-8aaf048f8afc": "Ofício CCT"
+            },
+            {
+              "d1f603a3-4105-4a10-bf5c-b39b3634a9d8": "REPIS - REGIME ESPECIAL DE PISO SALARIAL"
+            },
+            {
+              "a0a0abb0-4706-41b8-b0f7-06ac66dbc7ad": "teste juridico "
+            }
+          ]
+        },
+        {
+          "id": "remove_type",
+          "description": "Tipo de remoção",
+          "type": "radio",
+          "default": "selected_workflows",
+          "options": [
+            {
+              "selected_workflows": "Remover Lead do fluxo de automação..."
+            },
+            {
+              "all_other_workflows": "Remover Lead de todos os outros fluxos de automação"
+            }
+          ]
+        }
+      ]
+    },
+    "unreleased": false
+  },
+  "ASLLB": {
+    "type": "ASLLB",
+    "paths": [
+      "executed"
+    ],
+    "description": "Adicionar base legal",
+    "description_values_empty": "Adicionar base legal<br><span class=\"empty-values-description\">Inserir uma base legal</span>",
+    "description_values_format": "Adicionar base legal<br><strong>{{communications}}</strong>",
+    "advanced": false,
+    "labels": {
+      "preview": false,
+      "new": false
+    },
+    "form": {
+      "title": "Adicionar base legal",
+      "fields": [
+        {
+          "id": "communications",
+          "description": "Selecione o tipo de base legal para comunicação",
+          "type": "select",
+          "default": "",
+          "validation": "^.+$",
+          "validation_message": "O valor da base legal não pode ser branco",
+          "options": [
+            {
+              "consent": "Consentimento"
+            },
+            {
+              "legitimate_interest": "Legítimo interesse"
+            },
+            {
+              "pre_existent_contract": "Contrato pré-existente"
+            },
+            {
+              "judicial_process": "Obrigação Legal, Processo Judicial ou Proteção ao crédito"
+            },
+            {
+              "vital_interest": "Interesse vital ou Tutela da saúde"
+            },
+            {
+              "public_interest": "Interesse público"
+            }
+          ]
+        }
+      ]
+    },
+    "unreleased": false
+  },
+  "RMLLB": {
+    "type": "RMLLB",
+    "paths": [
+      "executed"
+    ],
+    "description": "Remover base legal",
+    "description_values_empty": "Remover Base Legal<br><strong>Base legal para o envio de comunicações</strong>",
+    "description_values_format": "Remover base legal<br><strong>Base legal para o envio de comunicações</strong>",
+    "advanced": false,
+    "labels": {
+      "preview": false,
+      "new": true
+    },
+    "form": {
+      "title": "Remover base legal",
+      "fields": []
+    },
+    "unreleased": false
+  },
+  "ADTAG": {
+    "type": "ADTAG",
+    "paths": [
+      "executed"
+    ],
+    "description": "Adicionar tag",
+    "description_values_empty": "Adicionar a tag <span class=\"empty-values-description\">Insira uma tag</span>",
+    "description_values_format": "Adicionar a tag <br><b>{{tag_name}}</b>",
+    "advanced": true,
+    "labels": {
+      "preview": false,
+      "new": false
+    },
+    "form": {
+      "title": "Adicionar tag",
+      "fields": [
+        {
+          "id": "tag_name",
+          "description": "Nome da tag",
+          "type": "text",
+          "default": "",
+          "validation": "^.{1,255}$",
+          "validation_message": "O valor da tag não pode ser branco ou ter mais que 255 caracteres",
+          "options": []
+        }
+      ]
+    },
+    "unreleased": false
+  },
+  "RMTAG": {
+    "type": "RMTAG",
+    "paths": [
+      "executed"
+    ],
+    "description": "Remover tag",
+    "description_values_empty": "Remover a tag <span class=\"empty-values-description\">Escolha uma tag</span>",
+    "description_values_format": "Remover a tag<br><b>{{tag_name}}</b>",
+    "advanced": true,
+    "labels": {
+      "preview": false,
+      "new": false
+    },
+    "form": {
+      "title": "Remover tag",
+      "fields": [
+        {
+          "id": "tag_name",
+          "description": "Tag a ser removida",
+          "type": "text",
+          "default": "",
+          "validation": "^.{1,255}$",
+          "validation_message": "O valor da tag não pode ser branco ou ter mais que 255 caracteres",
+          "options": []
+        }
+      ]
+    },
+    "unreleased": false
+  },
+  "MKOPP": {
+    "type": "MKOPP",
+    "paths": [
+      "executed"
+    ],
+    "description": "Marcar como Oportunidade",
+    "description_values_empty": "Marcar o Lead como oportunidade",
+    "description_values_format": "Marcar o Lead como oportunidade",
+    "advanced": true,
+    "labels": {
+      "preview": false,
+      "new": false
+    },
+    "form": null,
+    "unreleased": false
+  },
+  "UNOPP": {
+    "type": "UNOPP",
+    "paths": [
+      "executed"
+    ],
+    "description": "Desmarcar Oportunidade",
+    "description_values_empty": "Desmarcar oportunidade",
+    "description_values_format": "Desmarcar oportunidade <br><b>Motivo {{reason}}</b>",
+    "advanced": true,
+    "labels": {
+      "preview": false,
+      "new": false
+    },
+    "form": {
+      "title": "Desmarcar Oportunidade",
+      "fields": [
+        {
+          "id": "reason",
+          "description": "Motivo",
+          "type": "text",
+          "default": "",
+          "validation": "^.{0,255}$",
+          "validation_message": "O tamanho máximo desse campo é de 255 caracteres",
+          "options": []
+        }
+      ]
+    },
+    "unreleased": false
+  },
+  "CGLST": {
+    "type": "CGLST",
+    "paths": [
+      "executed"
+    ],
+    "description": "Alterar estágio do lead",
+    "description_values_empty": "Alterar estágio do Lead para  <span class=\"empty-values-description\">Selecione um estágio</span>",
+    "description_values_format": "Alterar estágio do Lead para<br><b>{{lifecycle_stage}}</b>",
+    "advanced": true,
+    "labels": {
+      "preview": false,
+      "new": false
+    },
+    "form": {
+      "title": "Alterar estágio do lead",
+      "fields": [
+        {
+          "id": "lifecycle_stage",
+          "description": "Estágio do lead",
+          "type": "select",
+          "default": "",
+          "validation": "^[0-9]+",
+          "validation_message": "Selecione o estágio dos Lead",
+          "options": [
+            {
+              "": "Selecione..."
+            },
+            {
+              "0": "Lead"
+            },
+            {
+              "1": "Lead Qualificado"
+            },
+            {
+              "2": "Cliente"
+            }
+          ]
+        }
+      ]
+    },
+    "unreleased": false
+  },
+  "MKSAL": {
+    "type": "MKSAL",
+    "paths": [
+      "executed"
+    ],
+    "description": "Marcar Venda",
+    "description_values_empty": "Marcar uma Venda",
+    "description_values_format": "Marcar Venda",
+    "advanced": true,
+    "labels": {
+      "preview": false,
+      "new": false
+    },
+    "form": null,
+    "unreleased": false
+  },
+  "NTEMA": {
+    "type": "NTEMA",
+    "paths": [
+      "executed"
+    ],
+    "description": "Notificar email",
+    "description_values_empty": "Notificar o email  <span class=\"empty-values-description\">Selecione um email</span>",
+    "description_values_format": "Notificar o email <br><b>{{email_to}}</b>",
+    "advanced": true,
+    "labels": {
+      "preview": false,
+      "new": false
+    },
+    "form": {
+      "title": "Notificar email",
+      "fields": [
+        {
+          "id": "email_to",
+          "description": "Email a ser notificado",
+          "type": "text",
+          "default": "",
+          "validation": "^(?:[a-z0-9!#$%&'*+/=?^_`{|}~-]+(?:\\.[a-z0-9!#$%&'*+/=?^_`{|}~-]+)*|\"(?:[\\x01-\\x08\\x0b\\x0c\\x0e-\\x1f\\x21\\x23-\\x5b\\x5d-\\x7f]|\\[\\x01-\\x09\\x0b\\x0c\\x0e-\\x7f])*\")@(?:(?:[a-z0-9](?:[a-z0-9-]*[a-z0-9])?\\.)+[a-z0-9](?:[a-z0-9-]*[a-z0-9])?|\\[(?:(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.){3}(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?|[a-z0-9-]*[a-z0-9]:(?:[\\x01-\\x08\\x0b\\x0c\\x0e-\\x1f\\x21-\\x5a\\x53-\\x7f]|\\[\\x01-\\x09\\x0b\\x0c\\x0e-\\x7f])+)\\])$",
+          "validation_message": "Insira um email válido",
+          "options": []
+        }
+      ]
+    },
+    "unreleased": false
+  },
+  "NTOWN": {
+    "type": "NTOWN",
+    "paths": [
+      "executed"
+    ],
+    "description": "Notificar dono do Lead",
+    "description_values_empty": "Notificar dono do Lead",
+    "description_values_format": "Notificar dono do Lead",
+    "advanced": true,
+    "labels": {
+      "preview": false,
+      "new": false
+    },
+    "form": null,
+    "unreleased": false
+  },
+  "OWROU": {
+    "type": "OWROU",
+    "paths": [
+      "executed"
+    ],
+    "description": "Atribuir dono do Lead (Distribuindo)",
+    "description_values_empty": "Atribuir dono do Lead distribuindo <span class=\"empty-values-description\">Selecione os usuários</span>",
+    "description_values_format": "Atribuir dono do Lead distribuindo <br>entre <b>{{owners_ids}}</b>",
+    "advanced": true,
+    "labels": {
+      "preview": false,
+      "new": false
+    },
+    "form": {
+      "title": "Atribuir dono do Lead (Distribuindo)",
+      "fields": [
+        {
+          "id": "owners_ids",
+          "description": "Seleciona os donos de Leads",
+          "type": "autocomplete",
+          "default": "",
+          "validation": "^[0-9]+$",
+          "validation_message": "Selecione os donos dos Leads",
+          "options": [
+            {
+              "1725043": "almeida.lino@gmail.com"
+            },
+            {
+              "781978": "isabela.boroni@rdstation.com"
+            },
+            {
+              "996902": "mkt@sincomercioguarulhos.com.br"
+            },
+            {
+              "1054608": "sena@sincomercioguarulhos.com.br"
+            },
+            {
+              "997570": "talitha.paollielo@rdstation.com"
+            }
+          ]
+        }
+      ]
+    },
+    "unreleased": false
+  },
+  "SDPWH": {
+    "type": "SDPWH",
+    "paths": [
+      "executed"
+    ],
+    "description": "Enviar para a URL (Integração)",
+    "description_values_empty": "Enviar para a URL de integração  <span class=\"empty-values-description\">Insira uma URL</span>",
+    "description_values_format": "Enviar para a URL de integração<br><b>{{url}}</b>",
+    "advanced": true,
+    "labels": {
+      "preview": false,
+      "new": false
+    },
+    "form": {
+      "title": "Enviar para a URL (Integração)",
+      "fields": [
+        {
+          "id": "url",
+          "description": "URL para post",
+          "type": "text",
+          "default": "",
+          "validation": "^(?:http(s)?:\\/\\/)?[\\w.-]+(?:\\.[\\w\\.-]+)+[\\w\\-\\._~:/?#[\\]@!%\\$&'\\(\\)\\*\\+,;=.]+$",
+          "validation_message": "Insira uma URL com formato válido",
+          "options": []
+        }
+      ]
+    },
+    "unreleased": false
+  },
+  "TWFLW": {
+    "type": "TWFLW",
+    "paths": [
+      "executed"
+    ],
+    "description": "Seguir no Twitter",
+    "description_values_empty": "Seguir o Lead no Twitter",
+    "description_values_format": "Seguir o Lead no Twitter",
+    "advanced": true,
+    "labels": {
+      "preview": false,
+      "new": false
+    },
+    "form": null,
+    "unreleased": false
+  },
+  "SDWPP": {
+    "type": "SDWPP",
+    "paths": [
+      "executed"
+    ],
+    "description": "nil",
+    "description_values_empty": "nil",
+    "description_values_format": "nil",
+    "advanced": false,
+    "labels": {
+      "preview": false,
+      "new": false
+    },
+    "form": null,
+    "unreleased": false
+  },
+  "TSTAB": {
+    "type": "TSTAB",
+    "paths": [
+      "true",
+      "false"
+    ],
+    "description": "",
+    "description_values_empty": "",
+    "description_values_format": "",
+    "advanced": true,
+    "labels": {
+      "preview": false,
+      "new": false
+    },
+    "form": null,
+    "unreleased": false
+  },
+  "SDDYC": {
+    "type": "SDDYC",
+    "paths": [
+      "executed"
+    ],
+    "description": "",
+    "description_values_empty": "",
+    "description_values_format": "",
+    "advanced": false,
+    "labels": {
+      "preview": false,
+      "new": false
+    },
+    "form": null,
+    "unreleased": false
+  },
+  "CRMCT": {
+    "type": "CRMCT",
+    "paths": [
+      "executed"
+    ],
+    "description": "Criar tarefa na Negociação no CRM",
+    "description_values_empty": "",
+    "description_values_format": "",
+    "advanced": false,
+    "labels": {
+      "preview": false,
+      "new": false
+    },
+    "form": null,
+    "unreleased": false
+  },
+  "CRMMD": {
+    "type": "CRMMD",
+    "paths": [
+      "executed"
+    ],
+    "description": "Mover Negociação no CRM",
+    "description_values_empty": "",
+    "description_values_format": "",
+    "advanced": false,
+    "labels": {
+      "preview": false,
+      "new": false
+    },
+    "form": null,
+    "unreleased": false
+  },
+  "CRMCP": {
+    "type": "CRMCP",
+    "paths": [
+      "true",
+      "false"
+    ],
+    "description": "",
+    "description_values_empty": "",
+    "description_values_format": "",
+    "advanced": false,
+    "labels": {
+      "preview": false,
+      "new": false
+    },
+    "form": null,
+    "unreleased": false
+  },
+  "CRMCR": {
+    "type": "CRMCR",
+    "paths": [
+      "true",
+      "false"
+    ],
+    "description": "",
+    "description_values_empty": "",
+    "description_values_format": "",
+    "advanced": false,
+    "labels": {
+      "preview": false,
+      "new": false
+    },
+    "form": null,
+    "unreleased": false
+  },
+  "CRMDO": {
+    "type": "CRMDO",
+    "paths": [
+      "executed"
+    ],
+    "description": "Alterar responsável da Negociação no CRM",
+    "description_values_empty": "",
+    "description_values_format": "",
+    "advanced": false,
+    "labels": {
+      "preview": false,
+      "new": false
+    },
+    "form": null,
+    "unreleased": false
+  },
+  "SDSMS": {
+    "type": "SDSMS",
+    "paths": [
+      "executed"
+    ],
+    "description": "",
+    "description_values_empty": "",
+    "description_values_format": "",
+    "advanced": false,
+    "labels": {
+      "preview": false,
+      "new": false
+    },
+    "form": null,
+    "unreleased": false
+  },
+  "CRMDS": {
+    "type": "CRMDS",
+    "paths": [
+      "executed"
+    ],
+    "description": "Atualizar status da Negociação no CRM",
+    "description_values_empty": "",
+    "description_values_format": "",
+    "advanced": false,
+    "labels": {
+      "preview": false,
+      "new": false
+    },
+    "form": null,
+    "unreleased": false
+  },
+  "CRMDN": {
+    "type": "CRMDN",
+    "paths": [
+      "executed"
+    ],
+    "description": "Criar anotação na Negociação no CRM",
+    "description_values_empty": "",
+    "description_values_format": "",
+    "advanced": false,
+    "labels": {
+      "preview": false,
+      "new": false
+    },
+    "form": null,
+    "unreleased": false
+  },
+  "CRMNA": {
+    "type": "CRMNA",
+    "paths": [
+      "executed"
+    ],
+    "description": "Atualizar nome da Negociação no CRM",
+    "description_values_empty": "",
+    "description_values_format": "",
+    "advanced": false,
+    "labels": {
+      "preview": false,
+      "new": false
+    },
+    "form": null,
+    "unreleased": false
+  },
+  "CRMAP": {
+    "type": "CRMAP",
+    "paths": [
+      "executed"
+    ],
+    "description": "Adicionar produto à Negociação no CRM",
+    "description_values_empty": "",
+    "description_values_format": "",
+    "advanced": false,
+    "labels": {
+      "preview": false,
+      "new": false
+    },
+    "form": null,
+    "unreleased": false
+  },
+  "SDTSF": {
+    "type": "SDTSF",
+    "paths": [
+      "executed"
+    ],
+    "description": "",
+    "description_values_empty": "",
+    "description_values_format": "",
+    "advanced": false,
+    "labels": {
+      "preview": false,
+      "new": false
+    },
+    "form": null,
+    "unreleased": false
+  },
+  "CRMST": {
+    "type": "CRMST",
+    "paths": [
+      "true",
+      "false"
+    ],
+    "description": "Dividir caminho por equipe CRM",
+    "description_values_empty": "",
+    "description_values_format": "",
+    "advanced": false,
+    "labels": {
+      "preview": false,
+      "new": false
+    },
+    "form": null,
+    "unreleased": false
+  },
+  "CRMUT": {
+    "type": "CRMUT",
+    "paths": [
+      "executed"
+    ],
+    "description": "Atualizar tarefa no CRM",
+    "description_values_empty": "",
+    "description_values_format": "",
+    "advanced": false,
+    "labels": {
+      "preview": false,
+      "new": false
+    },
+    "form": null,
+    "unreleased": false
+  },
+  "SDOSF": {
+    "type": "SDOSF",
+    "paths": [
+      "executed"
+    ],
+    "description": "",
+    "description_values_empty": "",
+    "description_values_format": "",
+    "advanced": false,
+    "labels": {
+      "preview": false,
+      "new": false
+    },
+    "form": null,
+    "unreleased": false
+  },
+  "SDDPD": {
+    "type": "SDDPD",
+    "paths": [
+      "executed"
+    ],
+    "description": "",
+    "description_values_empty": "",
+    "description_values_format": "",
+    "advanced": false,
+    "labels": {
+      "preview": false,
+      "new": false
+    },
+    "form": null,
+    "unreleased": false
+  },
+  "SDDHS": {
+    "type": "SDDHS",
+    "paths": [
+      "executed"
+    ],
+    "description": "",
+    "description_values_empty": "",
+    "description_values_format": "",
+    "advanced": false,
+    "labels": {
+      "preview": false,
+      "new": false
+    },
+    "form": null,
+    "unreleased": false
+  },
+  "SDCHS": {
+    "type": "SDCHS",
+    "paths": [
+      "executed"
+    ],
+    "description": "",
+    "description_values_empty": "",
+    "description_values_format": "",
+    "advanced": false,
+    "labels": {
+      "preview": false,
+      "new": false
+    },
+    "form": null,
+    "unreleased": false
+  },
+  "SDLPD": {
+    "type": "SDLPD",
+    "paths": [
+      "executed"
+    ],
+    "description": "",
+    "description_values_empty": "",
+    "description_values_format": "",
+    "advanced": false,
+    "labels": {
+      "preview": false,
+      "new": false
+    },
+    "form": null,
+    "unreleased": false
+  },
+  "SDCPD": {
+    "type": "SDCPD",
+    "paths": [
+      "executed"
+    ],
+    "description": "",
+    "description_values_empty": "",
+    "description_values_format": "",
+    "advanced": false,
+    "labels": {
+      "preview": false,
+      "new": false
+    },
+    "form": null,
+    "unreleased": false
+  },
+  "CDSEG": {
+    "type": "CDSEG",
+    "paths": [
+      "true",
+      "false"
+    ],
+    "description": "Dividir caminho (por Segmentação)",
+    "description_values_empty": "Faz parte da lista <span class=\"empty-values-description\">Selecione uma segmentação</span>",
+    "description_values_format": "Faz parte da lista <br><b>{{segmentation_list_id}}</b>",
+    "advanced": true,
+    "labels": {
+      "preview": false,
+      "new": false
+    },
+    "form": {
+      "title": "Dividir caminho (por Segmentação)",
+      "fields": [
+        {
+          "id": "segmentation_list_id",
+          "description": "Lista de segmentação",
+          "type": "select",
+          "default": "",
+          "validation": "^[0-9]+$",
+          "validation_message": "Selecione uma segmentação",
+          "options": [
+            {
+              "": "Selecione..."
+            },
+            {
+              "10254839": "451 - Veículos Usados"
+            },
+            {
+              "10254845": "4741500 - Tintas e Pinturas"
+            },
+            {
+              "10254859": "4742300 - Material Elétrico"
+            },
+            {
+              "10254863": "4744001 - Ferragens e Ferramentas"
+            },
+            {
+              "10254876": "4744002 - Madereira"
+            },
+            {
+              "10254904": "4744003 - Materiais Hidráulicos"
+            },
+            {
+              "10254920": "4744005 - Material de Construção"
+            },
+            {
+              "10327108": "475 Cama Armarinho"
+            },
+            {
+              "10327123": "476 Papel Brinquedos"
+            },
+            {
+              "10327164": "478 Vest Bij"
+            },
+            {
+              "9710431": "Abriram e não se inscreveram"
+            },
+            {
+              "15681713": "abriu-email-analise-GRATUITA-01"
+            },
+            {
+              "9708233": "Assembleia 28-08"
+            },
+            {
+              "20115665": "BANCO CONTRIBUINTES 17-09-2026"
+            },
+            {
+              "10114253": "Banco de Dados - Empresas Grande - SA - LTDA"
+            },
+            {
+              "10115931": "Banco de Dados - Repis - EPP - ME - M"
+            },
+            {
+              "10117629": "Banco de Dados - Repis - M - EPP - ME 1"
+            },
+            {
+              "10117809": "Banco de Dados - Repis - M - EPP - ME 2"
+            },
+            {
+              "19592811": "BANCO DE DADOS 14/05/2026"
+            },
+            {
+              "19137497": "BANCO DE DADOS 28/01"
+            },
+            {
+              "18792233": "Banco de envios 25/11"
+            },
+            {
+              "20115658": "BANCO EM ATRASO - 17-09-2026"
+            },
+            {
+              "19425616": "Banco em atraso 02/04/2026"
+            },
+            {
+              "19689291": "BANCO ENVIO 18/06/2026"
+            },
+            {
+              "20115635": "BANCO GERAL RD - 17-019-2026"
+            },
+            {
+              "19848027": "BANCO RD - 28-07 COBRANÇA"
+            },
+            {
+              "19124040": "BANCO RD 26-01-01"
+            },
+            {
+              "19929803": "BANCO RD EM ATRASO - 04-08-2026"
+            },
+            {
+              "19861307": "BANCO RD GERAL - 20-07-2026"
+            },
+            {
+              "11732678": "Base de Contatos - 22/02/24"
+            },
+            {
+              "15289761": "BASE LEADS 100125"
+            },
+            {
+              "19337656": "boleto em aberto 13/03"
+            },
+            {
+              "19262023": "boleto em aberto 25/02/2026"
+            },
+            {
+              "19304833": "boletos em aberto 06/03"
+            },
+            {
+              "10169542": "Bounce"
+            },
+            {
+              "9745856": "Cadastro Geral"
+            },
+            {
+              "19779348": "CAMPANHA BOLETOS 08-07-2026"
+            },
+            {
+              "8814467": "Clientes (estágio no funil)"
+            },
+            {
+              "16658495": "COMÉRCIO CONTRIBUINTES-04"
+            },
+            {
+              "9511818": "Confirmação Inscrição Curso PLR"
+            },
+            {
+              "9413110": "Contabilidades"
+            },
+            {
+              "10255104": "Contabilidades"
+            },
+            {
+              "10088097": "Contabilidades 25/09/23"
+            },
+            {
+              "10255131": "Contabilidades Grandes"
+            },
+            {
+              "17911732": "Contribuinte 04/08 "
+            },
+            {
+              "15506970": "CONTRIBUINTE 29-01-2025"
+            },
+            {
+              "10254835": "Contribuintes"
+            },
+            {
+              "15290514": "CONTRIBUINTES 01-2025"
+            },
+            {
+              "18160450": "CONTRIBUINTES 02/09/2025"
+            },
+            {
+              "17143256": "CONTRIBUINTES 04/06/2025"
+            },
+            {
+              "9412642": "CONTRIBUINTES 07-23"
+            },
+            {
+              "18200383": "Contribuintes 08/09"
+            },
+            {
+              "17605387": "Contribuintes 10/07/2025"
+            },
+            {
+              "17233548": "Contribuintes 11/06/2025"
+            },
+            {
+              "15713586": "contribuintes 14/02/2025"
+            },
+            {
+              "16079736": "Contribuintes 17/03/2025"
+            },
+            {
+              "9722966": "CONTRIBUINTES 22-08-23"
+            },
+            {
+              "18305657": "Contribuintes 22/09/2025"
+            },
+            {
+              "17427179": "Contribuintes 26/06/2025"
+            },
+            {
+              "18801301": "Contribuintes 26/11"
+            },
+            {
+              "18367578": "Contribuintes 30/09/2025"
+            },
+            {
+              "19753852": "CONTRIBUINTES ATUAIS  1 -06-2026"
+            },
+            {
+              "19753934": "CONTRIBUINTES ATUAIS  1 -06-2026"
+            },
+            {
+              "11419330": "Contribuintes de 29/01/24"
+            },
+            {
+              "12366229": "CONTRIBUINTES ESC 04-2024"
+            },
+            {
+              "19903744": "CONTRIBUINTES RD - 29-07-2026"
+            },
+            {
+              "10926644": "CONTRIBUINTES SINCOMERCIO 12-12-23"
+            },
+            {
+              "10088138": "CONTRIBUINTES-25-09"
+            },
+            {
+              "14298969": "contribuintes101024"
+            },
+            {
+              "12027441": "cpffortecnpjconsistente"
+            },
+            {
+              "12033082": "cpffortecnpjconsistente2"
+            },
+            {
+              "11998358": "CURSO CPF 19-03"
+            },
+            {
+              "13337675": "drcomercio0724"
+            },
+            {
+              "10530979": "EPP & ME - Centro"
+            },
+            {
+              "13622571": "EPP LTDA EIRELI"
+            },
+            {
+              "9739075": "Escritorio Faturado 2"
+            },
+            {
+              "9387344": "ESCRITÓRIO FATURADO RD"
+            },
+            {
+              "10846002": "Flores"
+            },
+            {
+              "10169598": "Hard Bounce"
+            },
+            {
+              "14298981": "inadimplentes101024"
+            },
+            {
+              "8814465": "Leads (estágio no funil)"
+            },
+            {
+              "8814470": "Leads ativos"
+            },
+            {
+              "11543092": "Leads capturados NEW FORM"
+            },
+            {
+              "8814471": "Leads inativos"
+            },
+            {
+              "9710379": "Leads para assembleia"
+            },
+            {
+              "8814466": "Leads Qualificados (estágio no funil)"
+            },
+            {
+              "8814469": "Leads sem informação de bases legais"
+            },
+            {
+              "12815768": "leadsplr27/05"
+            },
+            {
+              "8822493": "Lista de Contabilidades 1000"
+            },
+            {
+              "10416699": "LISTA DE CONTATOS CURSO SEBRAE"
+            },
+            {
+              "10254941": "Material de Construção"
+            },
+            {
+              "13622758": "ME"
+            },
+            {
+              "12543537": "NOVOS CONTRIBUINTES 03/05"
+            },
+            {
+              "9412594": "NÃO CONTRIBUINTES"
+            },
+            {
+              "8814468": "Oportunidades"
+            },
+            {
+              "10254944": "Pedras e Revestimentos"
+            },
+            {
+              "10926832": "PLANILHA RD 12-12-23"
+            },
+            {
+              "13622741": "REDE - EPP - DEMAIS"
+            },
+            {
+              "19507083": "REGULARIZAÇÃO CONTRIBUIÇÃO"
+            },
+            {
+              "10327176": "Repis 10-23"
+            },
+            {
+              "11741564": "Rock Data 23/02/24"
+            },
+            {
+              "19797204": "Segmentação Leads criados em 2023"
+            },
+            {
+              "13047291": "sgi1906"
+            },
+            {
+              "12932388": "sgidrcomercio"
+            },
+            {
+              "8814464": "Todos os contatos da base de Leads"
+            },
+            {
+              "9507411": "Usuarios Site Sincomercio 08/23"
+            },
+            {
+              "14754983": "VENCIDAS 14-11-2024"
+            },
+            {
+              "19357016": "vencidos 18/03"
+            },
+            {
+              "15601276": "zeki-abriram-email-01"
+            },
+            {
+              "15601278": "zeki-abriram-email-02"
+            },
+            {
+              "15582012": "zeki-NAO-abriram-email-01"
+            }
+          ]
+        }
+      ]
+    },
+    "unreleased": false
+  },
+  "SDEMA": {
+    "type": "SDEMA",
+    "paths": [
+      "executed"
+    ],
+    "description": "Enviar email",
+    "description_values_empty": "Enviar o email <span class=\"empty-values-description\">Selecione um email</span>",
+    "description_values_format": "Enviar o email <br><b>{{email_data_id}}</b>",
+    "advanced": false,
+    "labels": {
+      "preview": false,
+      "new": false
+    },
+    "form": {
+      "title": "Enviar email",
+      "fields": [
+        {
+          "id": "email_data_id",
+          "description": "Selecione um email",
+          "type": "select",
+          "default": "",
+          "validation": "^[0-9]+$",
+          "validation_message": "Selecione um email",
+          "options": [
+            {
+              "": "Selecione..."
+            },
+            {
+              "14980650": "2º Convite Fictício"
+            },
+            {
+              "15073399": "Agradecimento por participar da reunião 23/01"
+            },
+            {
+              "15088075": "Aviso 1h antes do evento 23/01"
+            },
+            {
+              "15087946": "Aviso 2h antes do evento 23/01"
+            },
+            {
+              "15088133": "Aviso 30min antes do evento 23/01"
+            },
+            {
+              "15088240": "Aviso das 10:15h 23/01"
+            },
+            {
+              "15088146": "Aviso das 10h 23/01"
+            },
+            {
+              "15088278": "Aviso das 15:15h 23/01"
+            },
+            {
+              "15265601": "Aviso de 15 min após o início dos eventos"
+            },
+            {
+              "15078047": "Chamado Final para o dia 23/01"
+            },
+            {
+              "13541308": "Confirmação Assembleia"
+            },
+            {
+              "14980188": "Convite aceito fictício"
+            },
+            {
+              "14979977": "Convite fictício"
+            },
+            {
+              "15192481": "Convite para interação 06/02"
+            },
+            {
+              "13542688": "É amanhã! Assembleia CCT 2023-2024"
+            },
+            {
+              "13372858": "E amanha - Curso PLR"
+            },
+            {
+              "16167248": "é amanhã simpósio 07/05"
+            },
+            {
+              "14973164": "Email 1 - [FORMULARIO SITE] Boas Vindas"
+            },
+            {
+              "14973165": "Email 2 - [FORMULÁRIO SITE] Como você foi atendido?"
+            },
+            {
+              "13527067": "Email Assembleia"
+            },
+            {
+              "13543762": "Email Assembleia 2"
+            },
+            {
+              "13543799": "Email Assembleia 3"
+            },
+            {
+              "15179353": "E-Mail para 1h antes dos eventos"
+            },
+            {
+              "15254214": "E-Mail para 30min antes dos eventos"
+            },
+            {
+              "15254277": "E-Mail para o início dos eventos"
+            },
+            {
+              "14420785": "Faz tempo Fluxo 1"
+            },
+            {
+              "14424218": "Faz tempo (ofício) - Fluxo 1"
+            },
+            {
+              "14424780": "Faz tempo (palestra) Fluxo 1"
+            },
+            {
+              "14392329": "Faz tempo - Resposta"
+            },
+            {
+              "15074052": "Link do Zoom 23/01"
+            },
+            {
+              "13341558": "Mod 2 Agradecimento - Curso PLR"
+            },
+            {
+              "13374682": "Modelo CCT"
+            },
+            {
+              "15118877": "Novo Aviso 30min antes do evento 23/01"
+            },
+            {
+              "14420466": "Oficio CCT 23/24 Fluxo 1"
+            },
+            {
+              "14422168": "Palestra Sebrae Fluxo 1"
+            },
+            {
+              "15087441": "Para quem não abriu o 1° E-Mail 23/01"
+            },
+            {
+              "15192235": "Para quem não se cadastrou, mas abriu o 1° E-mail 06/02 - SST e e-Social"
+            },
+            {
+              "15073759": "Para quem não se cadastrou, mas abriu o 1° E-mail 23/01"
+            },
+            {
+              "16365704": "plr21/05/24"
+            },
+            {
+              "14683744": "Primeira Chamada Como evitar as multas no e-social"
+            },
+            {
+              "13341524": "Primeira Chamada - Curso PLR"
+            },
+            {
+              "13827357": "Repis23/24"
+            },
+            {
+              "18367149": "Resposta automática da Landing Page 10 Mil Pés"
+            },
+            {
+              "16246169": "Resposta automática da Landing Page CICLO DE ENCONTROS EMPRESÁRIAIS"
+            },
+            {
+              "18832575": "Resposta automática da Landing Page Consultoria Jurídica"
+            },
+            {
+              "13562563": "Resposta automática da Landing Page Convenção Coletiva 2024"
+            },
+            {
+              "13710336": "Resposta automática da Landing Page Convocação Assembleia"
+            },
+            {
+              "16776304": "Resposta automática da Landing Page Empresa Digitalizada"
+            },
+            {
+              "19675836": "Resposta automática da Landing Page NR - 1"
+            },
+            {
+              "15018625": "Resposta automática da Landing Page O que você precisa saber para evitar Processos Judiciais na sua Empresa"
+            },
+            {
+              "18977325": "Resposta automática da Landing Page PLR"
+            },
+            {
+              "18779025": "Resposta automática da Landing Page Repis"
+            },
+            {
+              "16591895": "Resposta automática da Landing Page REUNIÃO DE “ALINHAMENTO DE EXPECTATIVAS” NEGOCIAÇÕES DATA-BASE 2026"
+            },
+            {
+              "15993504": "Resposta automática da Landing Page SIMPÓSIO"
+            },
+            {
+              "15230350": "Resposta de inscrição pelo evento do dia 06/02"
+            },
+            {
+              "22677819": "REUNIÃO DE ALINHAMENTO DE EXPECTATIVAS DATA-BASE 2026/2027 (2)"
+            },
+            {
+              "14683165": "Segunda Chamada Como evitar as multas no e-social"
+            },
+            {
+              "13363581": "Segunda Chamada - Curso PLR"
+            }
+          ]
+        }
+      ]
+    },
+    "unreleased": false
+  },
+  "ADLTW": {
+    "type": "ADLTW",
+    "paths": [
+      "executed"
+    ],
+    "description": "Adicionar Lead a outro fluxo",
+    "description_values_empty": "Adicionar Lead em outro fluxo de automação<br><span class=\"empty-values-description\">Selecione fluxos de automação</span>",
+    "description_values_format": "Adicionar Lead em outro fluxo de automação<br> <b>{{workflow_ids}}</b>",
+    "advanced": true,
+    "labels": {
+      "preview": false,
+      "new": false
+    },
+    "form": {
+      "title": "Adicionar Lead a outro fluxo",
+      "fields": [
+        {
+          "id": "workflow_ids",
+          "description": "Escolha o(s) fluxo(s) paralelo(s) para adicionar os Leads",
+          "type": "autocomplete",
+          "default": "",
+          "validation": "^[0-9a-fA-F]{8}\\-[0-9a-fA-F]{4}\\-[0-9a-fA-F]{4}\\-[0-9a-fA-F]{4}\\-[0-9a-fA-F]{12}$",
+          "validation_message": "Selecione ao menos um fluxo paralelo",
+          "options": [
+            {
+              "e83aff8f-4446-4afb-b10a-41138c1792f0": "agradecimento"
+            },
+            {
+              "081176e4-886d-4453-8cd1-d552166ae6b5": "Agradecimento"
+            },
+            {
+              "16248533-aed9-47cc-acdf-145395e64704": "Agradecimento sua inscrição!"
+            },
+            {
+              "d0bc43f0-db07-4723-a335-2c2ed61e278c": "Agradecimento sua inscrição! - CICLO DE ENCONTROS EMPRESARIAIS"
+            },
+            {
+              "57d4c6bf-4244-43e7-9ea1-6ff1ac534b66": "Como evitar processos judiciais na sua empresa 23/01 confirmação de presença"
+            },
+            {
+              "d1dcd1e8-86ed-4b18-bca7-79f196eb53e1": "confirmação"
+            },
+            {
+              "d952489f-ef83-4f75-b865-9c9a49e43a5c": "Curso NR-1"
+            },
+            {
+              "8b5f1ff8-79d4-4296-a838-f2937b184ca8": "Curso PLR"
+            },
+            {
+              "5f497dc7-9839-4125-81d3-1aeb1b6bf911": "Escola de negócios"
+            },
+            {
+              "2519617b-5e5d-48dd-a58d-318be8616b64": "Fluxo Assembleia"
+            },
+            {
+              "a300dcc2-0334-4924-9640-492a5b19711b": "Fluxo Café da Manhã Contabilidades"
+            },
+            {
+              "6db02ba8-1fa4-42e3-bc64-226ea68fe53d": "Fluxo CCT - Curso PLR"
+            },
+            {
+              "46af0f11-cb37-4c55-bbd2-7cf1f8a2c326": "Fluxo Curso PLR"
+            },
+            {
+              "178054e8-b9f4-4156-b9ea-29f7c059e24a": "Fluxo Palestra"
+            },
+            {
+              "5aa47010-0581-4fbf-b073-dac0ce7fc11f": "Fluxo Palestra - duplicado"
+            },
+            {
+              "daac37b1-9e41-4bdf-9e97-ac606c5a6c5d": "Lembrete Assembleia"
+            },
+            {
+              "50fefc9f-c83d-4ae1-9486-e14d57858d02": "Obrigado por se inscrever na assembleia!"
+            },
+            {
+              "71f84a20-0766-4293-a448-8aaf048f8afc": "Ofício CCT"
+            },
+            {
+              "d1f603a3-4105-4a10-bf5c-b39b3634a9d8": "REPIS - REGIME ESPECIAL DE PISO SALARIAL"
+            },
+            {
+              "a0a0abb0-4706-41b8-b0f7-06ac66dbc7ad": "teste juridico "
+            }
+          ]
+        }
+      ]
+    },
+    "unreleased": false
+  },
+  "SLOWN": {
+    "type": "SLOWN",
+    "paths": [
+      "executed"
+    ],
+    "description": "Alterar dono do Lead",
+    "description_values_empty": "Alterar dono do Lead  <span class=\"empty-values-description\">Selecione um usuário</span>",
+    "description_values_format": "Alterar dono do Lead <br><b>{{owner_id}}</b>",
+    "advanced": true,
+    "labels": {
+      "preview": false,
+      "new": false
+    },
+    "form": {
+      "title": "Alterar dono do Lead",
+      "fields": [
+        {
+          "id": "owner_id",
+          "description": "Selecione um usuário para ser Dono do Lead",
+          "type": "select",
+          "default": "",
+          "validation": "^[0-9]+$",
+          "validation_message": "O campo acima não pode ficar vazio",
+          "options": [
+            {
+              "": "Selecione..."
+            },
+            {
+              "1725043": "almeida.lino@gmail.com"
+            },
+            {
+              "781978": "isabela.boroni@rdstation.com"
+            },
+            {
+              "996902": "mkt@sincomercioguarulhos.com.br"
+            },
+            {
+              "1054608": "sena@sincomercioguarulhos.com.br"
+            },
+            {
+              "997570": "talitha.paollielo@rdstation.com"
+            }
+          ]
+        }
+      ]
+    },
+    "unreleased": false
+  }
+}

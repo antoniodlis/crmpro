@@ -1,0 +1,461 @@
+[
+  {
+    "idx": 0,
+    "method": "GET",
+    "domain": "front-hub-service.rdops.systems",
+    "path": "/microfrontends/growth-frontend-modal-hr",
+    "query": "",
+    "status": 200,
+    "mime": "application/json"
+  },
+  {
+    "idx": 1,
+    "method": "GET",
+    "domain": "front-hub-service.rdops.systems",
+    "path": "/microfrontends/growth-frontend-growth-modal-hr",
+    "query": "",
+    "status": 200,
+    "mime": "application/json"
+  },
+  {
+    "idx": 2,
+    "method": "GET",
+    "domain": "front-hub-service.rdops.systems",
+    "path": "/microfrontends/growth-frontend-modal-automation-triggers",
+    "query": "",
+    "status": 200,
+    "mime": "application/json"
+  },
+  {
+    "idx": 3,
+    "method": "GET",
+    "domain": "front-hub-service.rdops.systems",
+    "path": "/microfrontends/growth-frontend-conversational-modal",
+    "query": "",
+    "status": 200,
+    "mime": "application/json"
+  },
+  {
+    "idx": 4,
+    "method": "GET",
+    "domain": "front-hub-service.rdops.systems",
+    "path": "/microfrontends/sms-frontend-sdsms-modal",
+    "query": "",
+    "status": 200,
+    "mime": "application/json"
+  },
+  {
+    "idx": 5,
+    "method": "POST",
+    "domain": "www.google-analytics.com",
+    "path": "/mp/collect",
+    "query": "measurement_id=G-P5VP1Y2EM8&api_secret=W8Ecr3TLTcSH4ykoZQFGLw",
+    "status": 204,
+    "mime": "text/plain"
+  },
+  {
+    "idx": 6,
+    "method": "POST",
+    "domain": "www.google-analytics.com",
+    "path": "/mp/collect",
+    "query": "measurement_id=G-P5VP1Y2EM8&api_secret=W8Ecr3TLTcSH4ykoZQFGLw",
+    "status": 204,
+    "mime": "text/plain"
+  },
+  {
+    "idx": 7,
+    "method": "GET",
+    "domain": "front-hub-service.rdops.systems",
+    "path": "/microfrontends/automation-frontend-editor",
+    "query": "",
+    "status": 200,
+    "mime": "application/json"
+  },
+  {
+    "idx": 8,
+    "method": "GET",
+    "domain": "cdn.segment.com",
+    "path": "/v1/projects/NcbG1loKSnW0hr2qMbHFIQbYRDtNECRH/settings",
+    "query": "",
+    "status": 200,
+    "mime": "application/json"
+  },
+  {
+    "idx": 9,
+    "method": "GET",
+    "domain": "sdk-configuration.browser-intake-us5-datadoghq.com",
+    "path": "/v1/2a329b17-9512-4874-ae6b-5033e9395139.json",
+    "query": "",
+    "status": 200,
+    "mime": "text/plain"
+  },
+  {
+    "idx": 10,
+    "method": "GET",
+    "domain": "app.rdstation.com.br",
+    "path": "/workflow-automation/api/actions",
+    "query": "except%5B%5D=ConditionSegmentation&except%5B%5D=SendEmail&except%5B%5D=AddLeadToWorkflows&except%5B%5D=SelectOwner",
+    "status": 304,
+    "mime": "application/json"
+  },
+  {
+    "idx": 11,
+    "method": "GET",
+    "domain": "app.rdstation.com.br",
+    "path": "/workflow-automation/api/actions",
+    "query": "action_type=ConditionSegmentation",
+    "status": 304,
+    "mime": "application/json"
+  },
+  {
+    "idx": 12,
+    "method": "GET",
+    "domain": "app.rdstation.com.br",
+    "path": "/workflow-automation/api/actions",
+    "query": "action_type=SendEmail",
+    "status": 304,
+    "mime": "application/json"
+  },
+  {
+    "idx": 13,
+    "method": "GET",
+    "domain": "app.rdstation.com.br",
+    "path": "/workflow-automation/api/actions",
+    "query": "action_type=AddLeadToWorkflows",
+    "status": 304,
+    "mime": "application/json"
+  },
+  {
+    "idx": 14,
+    "method": "GET",
+    "domain": "app.rdstation.com.br",
+    "path": "/workflow-automation/api/actions",
+    "query": "action_type=SelectOwner",
+    "status": 304,
+    "mime": "application/json"
+  },
+  {
+    "idx": 15,
+    "method": "GET",
+    "domain": "app.rdstation.com.br",
+    "path": "/web_api/v1/contact_management/autocomplete/totvs_rm_tcgi",
+    "query": "term=",
+    "status": 304,
+    "mime": "application/json"
+  },
+  {
+    "idx": 16,
+    "method": "GET",
+    "domain": "app.rdstation.com.br",
+    "path": "/web_api/v1/automation/workflows/new",
+    "query": "",
+    "status": 200,
+    "mime": "application/json"
+  },
+  {
+    "idx": 17,
+    "method": "GET",
+    "domain": "app.rdstation.com.br",
+    "path": "/me",
+    "query": "",
+    "status": 304,
+    "mime": "application/json"
+  },
+  {
+    "idx": 18,
+    "method": "GET",
+    "domain": "front-hub-service.rdops.systems",
+    "path": "/microfrontends/copilot-chat-widget",
+    "query": "",
+    "status": 200,
+    "mime": "application/json"
+  },
+  {
+    "idx": 19,
+    "method": "GET",
+    "domain": "app.rdstation.com.br",
+    "path": "/web_api/v1/whatsapp/account",
+    "query": "",
+    "status": 404,
+    "mime": "application/json"
+  },
+  {
+    "idx": 20,
+    "method": "GET",
+    "domain": "app.rdstation.com.br",
+    "path": "/web_api/v1/sms/account",
+    "query": "",
+    "status": 304,
+    "mime": "application/json"
+  },
+  {
+    "idx": 21,
+    "method": "GET",
+    "domain": "app.rdstation.com.br",
+    "path": "/web_api/v1/sms/account/usage/free",
+    "query": "",
+    "status": 304,
+    "mime": "application/json"
+  },
+  {
+    "idx": 22,
+    "method": "GET",
+    "domain": "app.rdstation.com.br",
+    "path": "/web_api/v1/automation/crm/integration_validations",
+    "query": "",
+    "status": 304,
+    "mime": "application/json"
+  },
+  {
+    "idx": 23,
+    "method": "GET",
+    "domain": "app.rdstation.com.br",
+    "path": "/web_api/v1/account_management/platform_accounts",
+    "query": "",
+    "status": 200,
+    "mime": "application/json"
+  },
+  {
+    "idx": 24,
+    "method": "GET",
+    "domain": "app.rdstation.com.br",
+    "path": "/web_api/v1/automation/crm/integration_validations",
+    "query": "",
+    "status": 304,
+    "mime": "application/json"
+  },
+  {
+    "idx": 25,
+    "method": "GET",
+    "domain": "app.rdstation.com.br",
+    "path": "/external-crm-integrations/salesforce/integration_validations",
+    "query": "",
+    "status": 304,
+    "mime": "application/json"
+  },
+  {
+    "idx": 26,
+    "method": "GET",
+    "domain": "app.rdstation.com.br",
+    "path": "/external-crm-integrations/pipedrive/integration_validations",
+    "query": "",
+    "status": 304,
+    "mime": "application/json"
+  },
+  {
+    "idx": 27,
+    "method": "GET",
+    "domain": "app.rdstation.com.br",
+    "path": "/external-crm-integrations/hubspot/integration_validations",
+    "query": "",
+    "status": 304,
+    "mime": "application/json"
+  },
+  {
+    "idx": 28,
+    "method": "POST",
+    "domain": "api.segment.io",
+    "path": "/v1/i",
+    "query": "",
+    "status": 200,
+    "mime": "application/json"
+  },
+  {
+    "idx": 29,
+    "method": "POST",
+    "domain": "api.segment.io",
+    "path": "/v1/g",
+    "query": "",
+    "status": 200,
+    "mime": "application/json"
+  },
+  {
+    "idx": 30,
+    "method": "POST",
+    "domain": "api.segment.io",
+    "path": "/v1/p",
+    "query": "",
+    "status": 200,
+    "mime": "application/json"
+  },
+  {
+    "idx": 31,
+    "method": "POST",
+    "domain": "browser-intake-us5-datadoghq.com",
+    "path": "/api/v2/rum",
+    "query": "ddsource=browser&dd-api-key=pube13446da60aea98dc75e78a4561ecb9a&dd-evp-origin-version=7.15.0&dd-evp-origin=browser&dd-request-id=fa0811df-c8d4-41a7-8e79-bc51a4c13f50&batch_time=1794920319524&_dd.api=fetch",
+    "status": 202,
+    "mime": "application/json"
+  },
+  {
+    "idx": 32,
+    "method": "POST",
+    "domain": "h.clarity.ms",
+    "path": "/collect",
+    "query": "",
+    "status": 204,
+    "mime": "text/plain"
+  },
+  {
+    "idx": 33,
+    "method": "POST",
+    "domain": "v5-b75ccb2b73c54aa4a5098ab7f8533696.ecs.us-east-2.on.aws",
+    "path": "/events",
+    "query": "cee=no",
+    "status": 200,
+    "mime": "application/json"
+  },
+  {
+    "idx": 34,
+    "method": "POST",
+    "domain": "browser-intake-us5-datadoghq.com",
+    "path": "/api/v2/rum",
+    "query": "ddsource=browser&dd-api-key=pube13446da60aea98dc75e78a4561ecb9a&dd-evp-origin-version=7.15.0&dd-evp-origin=browser&dd-request-id=8d06b756-599f-4740-911a-a17c94c1608e&batch_time=1794920319638&_dd.api=fetch",
+    "status": 202,
+    "mime": "application/json"
+  },
+  {
+    "idx": 35,
+    "method": "POST",
+    "domain": "browser-intake-us5-datadoghq.com",
+    "path": "/api/v2/rum",
+    "query": "ddsource=browser&dd-api-key=pube13446da60aea98dc75e78a4561ecb9a&dd-evp-origin-version=7.15.0&dd-evp-origin=browser&dd-request-id=4d31b436-6e8c-48a3-86c9-e476d8992264&batch_time=1794920319639&_dd.api=fetch",
+    "status": 202,
+    "mime": "application/json"
+  },
+  {
+    "idx": 36,
+    "method": "POST",
+    "domain": "browser-intake-us5-datadoghq.com",
+    "path": "/api/v2/rum",
+    "query": "ddsource=browser&dd-api-key=pube13446da60aea98dc75e78a4561ecb9a&dd-evp-origin-version=7.15.0&dd-evp-origin=browser&dd-request-id=3b5e624e-c6fe-4ba9-9dc0-65269891ee30&batch_time=1794920319640&_dd.api=fetch",
+    "status": 202,
+    "mime": "application/json"
+  },
+  {
+    "idx": 37,
+    "method": "POST",
+    "domain": "browser-intake-us5-datadoghq.com",
+    "path": "/api/v2/rum",
+    "query": "ddsource=browser&dd-api-key=pube13446da60aea98dc75e78a4561ecb9a&dd-evp-origin-version=7.15.0&dd-evp-origin=browser&dd-request-id=41666d7c-b370-4f19-a658-31308ecd2b10&batch_time=1794920319641&_dd.api=fetch",
+    "status": 202,
+    "mime": "application/json"
+  },
+  {
+    "idx": 38,
+    "method": "POST",
+    "domain": "browser-intake-us5-datadoghq.com",
+    "path": "/api/v2/rum",
+    "query": "ddsource=browser&dd-api-key=pube13446da60aea98dc75e78a4561ecb9a&dd-evp-origin-version=7.15.0&dd-evp-origin=browser&dd-request-id=0926f2ca-37fd-4620-8cbc-36d8804d2b0b&batch_time=1794920319786&_dd.api=fetch",
+    "status": 202,
+    "mime": "application/json"
+  },
+  {
+    "idx": 39,
+    "method": "POST",
+    "domain": "browser-intake-us5-datadoghq.com",
+    "path": "/api/v2/rum",
+    "query": "ddsource=browser&dd-api-key=pube13446da60aea98dc75e78a4561ecb9a&dd-evp-origin-version=7.15.0&dd-evp-origin=browser&dd-request-id=d2f98b5a-8e6c-4c83-baf8-cf54ba0134c1&batch_time=1794920319873&_dd.api=fetch",
+    "status": 202,
+    "mime": "application/json"
+  },
+  {
+    "idx": 40,
+    "method": "POST",
+    "domain": "browser-intake-us5-datadoghq.com",
+    "path": "/api/v2/rum",
+    "query": "ddsource=browser&dd-api-key=pube13446da60aea98dc75e78a4561ecb9a&dd-evp-origin-version=7.15.0&dd-evp-origin=browser&dd-request-id=5a2413e3-0bda-4ee4-8452-5ea7bff326d5&batch_time=1794920319893&_dd.api=fetch",
+    "status": 202,
+    "mime": "application/json"
+  },
+  {
+    "idx": 41,
+    "method": "POST",
+    "domain": "px.ads.linkedin.com",
+    "path": "/wa/",
+    "query": "medium=fetch&fmt=g",
+    "status": 204,
+    "mime": "x-unknown"
+  },
+  {
+    "idx": 42,
+    "method": "POST",
+    "domain": "browser-intake-us5-datadoghq.com",
+    "path": "/api/v2/rum",
+    "query": "ddsource=browser&dd-api-key=pube13446da60aea98dc75e78a4561ecb9a&dd-evp-origin-version=7.15.0&dd-evp-origin=browser&dd-request-id=012facf9-b962-46ab-a0fe-324d2df6bdba&batch_time=1794920319902&_dd.api=fetch",
+    "status": 202,
+    "mime": "application/json"
+  },
+  {
+    "idx": 43,
+    "method": "POST",
+    "domain": "browser-intake-us5-datadoghq.com",
+    "path": "/api/v2/rum",
+    "query": "ddsource=browser&dd-api-key=pube13446da60aea98dc75e78a4561ecb9a&dd-evp-origin-version=7.15.0&dd-evp-origin=browser&dd-request-id=ae581068-1bd3-47b4-9f90-682455783196&batch_time=1794920319911&_dd.api=fetch",
+    "status": 202,
+    "mime": "application/json"
+  },
+  {
+    "idx": 44,
+    "method": "POST",
+    "domain": "browser-intake-us5-datadoghq.com",
+    "path": "/api/v2/rum",
+    "query": "ddsource=browser&dd-api-key=pube13446da60aea98dc75e78a4561ecb9a&dd-evp-origin-version=7.15.0&dd-evp-origin=browser&dd-request-id=1483eca2-d1cb-4433-a032-815bb69b1b8a&batch_time=1794920320017&_dd.api=fetch",
+    "status": 202,
+    "mime": "application/json"
+  },
+  {
+    "idx": 45,
+    "method": "POST",
+    "domain": "api.segment.io",
+    "path": "/v1/t",
+    "query": "",
+    "status": 200,
+    "mime": "application/json"
+  },
+  {
+    "idx": 46,
+    "method": "POST",
+    "domain": "browser-intake-us5-datadoghq.com",
+    "path": "/api/v2/rum",
+    "query": "ddsource=browser&dd-api-key=pube13446da60aea98dc75e78a4561ecb9a&dd-evp-origin-version=7.15.0&dd-evp-origin=browser&dd-request-id=c37a5513-0289-4326-a853-bc19ccbf5d5c&batch_time=1794920320128&_dd.api=fetch",
+    "status": 202,
+    "mime": "application/json"
+  },
+  {
+    "idx": 47,
+    "method": "POST",
+    "domain": "browser-intake-us5-datadoghq.com",
+    "path": "/api/v2/rum",
+    "query": "ddsource=browser&dd-api-key=pube13446da60aea98dc75e78a4561ecb9a&dd-evp-origin-version=7.15.0&dd-evp-origin=browser&dd-request-id=25249b2a-cc8f-4f63-8ca6-8ce80b638140&batch_time=1794920320187&_dd.api=fetch",
+    "status": 202,
+    "mime": "application/json"
+  },
+  {
+    "idx": 48,
+    "method": "POST",
+    "domain": "browser-intake-us5-datadoghq.com",
+    "path": "/api/v2/rum",
+    "query": "ddsource=browser&dd-api-key=pube13446da60aea98dc75e78a4561ecb9a&dd-evp-origin-version=7.15.0&dd-evp-origin=browser&dd-request-id=fe97d5ee-7143-4c04-a721-c704d91a4e4b&batch_time=1794920320247&_dd.api=fetch",
+    "status": 202,
+    "mime": "application/json"
+  },
+  {
+    "idx": 49,
+    "method": "POST",
+    "domain": "h.clarity.ms",
+    "path": "/collect",
+    "query": "",
+    "status": 204,
+    "mime": "text/plain"
+  },
+  {
+    "idx": 50,
+    "method": "POST",
+    "domain": "px.ads.linkedin.com",
+    "path": "/wa/",
+    "query": "medium=fetch&fmt=g",
+    "status": 204,
+    "mime": "x-unknown"
+  }
+]
