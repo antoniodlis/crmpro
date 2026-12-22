@@ -1,6 +1,6 @@
 // Menu lógico aprovado do Pasta Pronta (21/12/2026).
 // Estrutura única e editável: renomear, reordenar, mostrar/ocultar (visible)
-// e mover subtopicos aqui, sem mexer nos componentes.
+// e mover subtópicos aqui, sem mexer nos componentes.
 // NOTA: permissão de gestão precisa ser bloqueada também no servidor;
 // `management: true` aqui é apenas organização visual nesta base.
 export interface MenuSubItem { id: string; label: string; visible?: boolean; badge?: string }
@@ -14,7 +14,7 @@ export const MENU_GROUPS: MenuGroup[] = [
   { id: 'central', label: 'Central', items: [
     { id: 'tarefas', label: 'Tarefas' },
     { id: 'alertas', label: 'Alertas' },
-    { id: 'lead-não-esfria', label: 'Lead não esfria' },
+    { id: 'lead-nao-esfria', label: 'Lead não esfria' },
   ]},
   { id: 'leads', label: 'Leads', items: [
     { id: 'leads', label: 'Meus Leads' },
