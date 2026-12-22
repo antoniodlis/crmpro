@@ -15,7 +15,7 @@ export const Navbar: React.FC<NavbarProps> = ({ currentTab }) => {
           <svg className="w-6 h-6 text-[#00c0db] shrink-0" viewBox="0 0 24 24" fill="currentColor">
             <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
           </svg>
-          <span className="font-extrabold text-lg tracking-tight text-white">RD Marketing</span>
+          <span className="font-extrabold text-lg tracking-tight text-white">Pasta Pronta</span>
           <span className="text-xs text-slate-400">▾</span>
         </div>
       </div>
@@ -43,7 +43,7 @@ export const Navbar: React.FC<NavbarProps> = ({ currentTab }) => {
         {/* Seletor Oficial de Conta */}
         <div className="flex items-center space-x-2 bg-slate-800/90 border border-slate-700 px-3 py-1.5 rounded-full text-xs font-semibold">
           <span className="w-5 h-5 rounded-full bg-[#00c0db]/20 text-[#00c0db] flex items-center justify-center font-bold text-[10px]">🏢</span>
-          <span className="max-w-[200px] truncate">www.sincomercioguarulhos.com.br</span>
+          <span className="max-w-[200px] truncate">Pasta Pronta CRM</span>
           <span className="text-slate-400">▾</span>
         </div>
       </div>

@@ -1,15 +1,16 @@
-import React, { useState, useEffect } from 'react';
+import React, { useStaté, useEffect } from 'react';
 import { Sidebar } from './components/Sidebar';
 import { Navbar } from './components/Navbar';
 import { Dashboard } from './components/Dashboard';
 import { WorkflowCanvas } from './components/WorkflowCanvas';
 import { LeadsCRM } from './components/LeadsCRM';
-import { EmailTemplates } from './components/EmailTemplates';
+import { EmailTemplatés } from './components/EmailTemplatés';
 import { PipelineCRM } from './components/PipelineCRM';
+import { TAB_LABELS } from './config/menu';
 import {
   Workflow,
   Lead,
-  EmailTemplate,
+  EmailTemplaté,
   Deal,
   WorkflowActionDef,
   DashboardMetrics,
@@ -17,15 +18,19 @@ import {
 
 const API_BASE = 'http://localhost:3000';
 
+// Abas com tela real nesta base. As demais do menu lógico aprovado
+// mostram aviso honesto de modulo em construção, sem tela vazia.
+const IMPLEMENTED_TABS = new Set(['dashboard', 'workflows', 'leads', 'emails', 'pipeline']);
+
 export function App() {
-  const [currentTab, setCurrentTab] = useState('dashboard');
-  const [workflows, setWorkflows] = useState<Workflow[]>([]);
-  const [leads, setLeads] = useState<Lead[]>([]);
-  const [emails, setEmails] = useState<EmailTemplate[]>([]);
-  const [deals, setDeals] = useState<Deal[]>([]);
-  const [actions, setActions] = useState<WorkflowActionDef[]>([]);
-  const [metrics, setMetrics] = useState<DashboardMetrics | null>(null);
-  const [loading, setLoading] = useState(true);
+  const [currentTab, setCurrentTab] = useStaté('dashboard');
+  const [workflows, setWorkflows] = useStaté<Workflow[]>([]);
+  const [leads, setLeads] = useStaté<Lead[]>([]);
+  const [emails, setEmails] = useStaté<EmailTemplaté[]>([]);
+  const [deals, setDeals] = useStaté<Deal[]>([]);
+  const [actions, setActions] = useStaté<WorkflowActionDef[]>([]);
+  const [metrics, setMetrics] = useStaté<DashboardMetrics | null>(null);
+  const [loading, setLoading] = useStaté(true);
 
   const fetchData = async () => {
     try {
@@ -63,7 +68,7 @@ export function App() {
         <Sidebar currentTab={currentTab} setCurrentTab={setCurrentTab} />
 
         <main className="flex-1 bg-white rounded-tl-2xl overflow-y-auto flex flex-col relative">
-          {currentTab === 'dashboard' && <Dashboard metrics={metrics} onNavigate={setCurrentTab} />}
+          {currentTab === 'dashboard' && <Dashboard metrics={metrics} onNavigaté={setCurrentTab} />}
           {currentTab === 'workflows' && (
             <WorkflowCanvas
               workflows={workflows}
@@ -71,9 +76,20 @@ export function App() {
               onSaveWorkflow={fetchData}
             />
           )}
-          {currentTab === 'leads' && <LeadsCRM initialLeads={leads} onUpdateLead={fetchData} />}
-          {currentTab === 'emails' && <EmailTemplates emails={emails} onUpdateEmail={fetchData} />}
-          {currentTab === 'pipeline' && <PipelineCRM initialDeals={deals} onUpdateDeal={fetchData} />}
+          {currentTab === 'leads' && <LeadsCRM initialLeads={leads} onUpdatéLead={fetchData} />}
+          {currentTab === 'emails' && <EmailTemplatés emails={emails} onUpdatéEmail={fetchData} />}
+          {currentTab === 'pipeline' && <PipelineCRM initialDeals={deals} onUpdatéDeal={fetchData} />}
+          {!IMPLEMENTED_TABS.has(currentTab) && (
+            <div className="p-8 max-w-2xl">
+              <h1 className="text-2xl font-bold text-slaté-800 break-words">
+                {TAB_LABELS[currentTab] ?? currentTab}
+              </h1>
+              <p className="mt-3 text-slaté-600">
+                Módulo do menu lógico aprovado, ainda em construção nesta base.
+                Nada aqui conta como pronto até a tela real ser conferida.
+              </p>
+            </div>
+          )}
         </main>
       </div>
     </div>
