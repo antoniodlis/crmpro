@@ -6,6 +6,7 @@ import { WorkflowCanvas } from './components/WorkflowCanvas';
 import { LeadsCRM } from './components/LeadsCRM';
 import { EmailTemplates } from './components/EmailTemplates';
 import { PipelineCRM } from './components/PipelineCRM';
+import { TAB_LABELS } from './config/menu';
 import {
   Workflow,
   Lead,
@@ -16,6 +17,10 @@ import {
 } from './types';
 
 const API_BASE = 'http://localhost:3000';
+
+// Abas com tela real nesta base. As demais do menu lógico aprovado
+// mostram aviso honesto de módulo em construção, sem tela vazia.
+const IMPLEMENTED_TABS = new Set(['dashboard', 'workflows', 'leads', 'emails', 'pipeline']);
 
 export function App() {
   const [currentTab, setCurrentTab] = useState('dashboard');
@@ -74,6 +79,17 @@ export function App() {
           {currentTab === 'leads' && <LeadsCRM initialLeads={leads} onUpdateLead={fetchData} />}
           {currentTab === 'emails' && <EmailTemplates emails={emails} onUpdateEmail={fetchData} />}
           {currentTab === 'pipeline' && <PipelineCRM initialDeals={deals} onUpdateDeal={fetchData} />}
+          {!IMPLEMENTED_TABS.has(currentTab) && (
+            <div className="p-8 max-w-2xl">
+              <h1 className="text-2xl font-bold text-slate-800 break-words">
+                {TAB_LABELS[currentTab] ?? currentTab}
+              </h1>
+              <p className="mt-3 text-slate-600">
+                Módulo do menu lógico aprovado, ainda em construção nesta base.
+                Nada aqui conta como pronto até a tela real ser conferida.
+              </p>
+            </div>
+          )}
         </main>
       </div>
     </div>
